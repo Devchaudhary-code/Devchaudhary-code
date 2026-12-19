@@ -25,7 +25,7 @@ My goal for the rebuild is to make each task easy to follow from start to finish
 
 **Human–AI interaction** · Why can a student follow an AI explanation but struggle to explain the idea independently? I’m reviewing research on how students judge their own understanding.
 
-**AI infrastructure** · I’m helping set up a university AI cluster, with a focus on how students and researchers can access shared computing resources through their university accounts.
+**AI infrastructure** · I’m helping set up an AI computing cluster at a university.
 
 **Next project** · I plan to build a Python research agent using LangGraph and RAG to compare papers and check whether each citation supports the claim it accompanies.
 
