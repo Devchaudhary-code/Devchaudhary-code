@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Dev Chaudhary · Artificial Intelligence at TH Deggendorf. Three stacked blue layers with a connected grid.">
 </picture>
 
-I study **Artificial Intelligence at TH Deggendorf** and build software in Java and Python. I like building tools that make complex ideas easier to explore, from interactive simulations to apps that check AI answers against source documents.
+I study **Artificial Intelligence at TH Deggendorf** and build software in Java and Python.
 
 [LinkedIn](https://www.linkedin.com/in/devchaudhary31) · [Email](mailto:devc4995@gmail.com)
 
