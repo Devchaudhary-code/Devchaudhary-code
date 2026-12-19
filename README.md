@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Dev Chaudhary · Artificial Intelligence at TH Deggendorf. Three stacked blue layers with a connected grid.">
 </picture>
 
-I study **Artificial Intelligence at TH Deggendorf** and build software in Java and Python. I’m especially interested in how AI agents divide work and how people judge the results.
+I study **Artificial Intelligence at TH Deggendorf** and build software in Java and Python. I like building tools that make complex ideas easier to explore, from interactive simulations to apps that check AI answers against source documents.
 
 [LinkedIn](https://www.linkedin.com/in/devchaudhary31) · [Email](mailto:devc4995@gmail.com)
 
@@ -19,13 +19,13 @@ On the history dashboard, the [Swing client](https://github.com/Devchaudhary-cod
 
 I’m rebuilding my Windows desktop app for delegating work to seven AI agents. In this .NET virtual office, a manager assigns tasks to specialists in research, strategy, engineering, finance, critique and QA.
 
-> Should the QA agent reproduce a bug from the original report before seeing the engineer’s fix? That’s one decision I’m exploring in the rebuild.
+My goal for the rebuild is to make each task easy to follow from start to finish, so you can see which agent picked it up, what it produced and what still needs review.
 
 ## What I’m exploring
 
 **Human–AI interaction** · Why can a student follow an AI explanation but struggle to explain the idea independently? I’m reviewing research on how students judge their own understanding.
 
-**AI infrastructure** · I’m working on setting up an AI cluster for a university.
+**AI infrastructure** · I’m helping set up a university AI cluster, with a focus on how students and researchers can access shared computing resources through their university accounts.
 
 **Next project** · I plan to build a Python research agent using LangGraph and RAG to compare papers and check whether each citation supports the claim it accompanies.
 
