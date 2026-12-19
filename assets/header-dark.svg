@@ -1,123 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
-  <title id="title">Dev Chaudhary · Artificial Intelligence</title>
-  <desc id="desc">AI student at TH Deggendorf, Germany. One signal splits into seven coloured streams, one for each role in Dev-AI Studio.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="name description">
+  <title id="name">Dev Chaudhary</title>
+  <desc id="description">Artificial Intelligence at TH Deggendorf. Three blue isometric layers separate to reveal a grid of connected points.</desc>
   <style>
-    @keyframes send { from { stroke-dashoffset: 0 } to { stroke-dashoffset: -1 } }
-    .signal { opacity: 0 }
-    @media (prefers-reduced-motion: no-preference) { .signal { opacity: 1; animation: send 5s linear infinite } }
-    @media (prefers-reduced-motion: reduce) { .signal { animation: none } }
+    @keyframes lift { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .top { animation: lift 6s ease-in-out infinite }
+      .middle { animation: lift 6s ease-in-out .55s infinite }
+    }
+    @media (prefers-reduced-motion: reduce) { .top, .middle { animation: none } }
   </style>
-  <rect width="1200" height="330" rx="14" fill="#101029"/>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.3" fill="#B6C5DE"/></pattern>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#B9E6FF"/><stop offset="1" stop-color="#527BFF"/></linearGradient>
+    <g id="plate" stroke-linejoin="round" stroke-width="2">
+      <path d="M-154 0v11L0 88l154-77V0" fill="#183AAB" stroke="#264CCC"/>
+      <path d="M0 77v11l154-77V0" fill="#3661ED"/>
+      <path d="M-154 0 0-77 154 0 0 77Z"/>
+    </g>
+  </defs>
+  <rect width="1200" height="330" rx="14" fill="#101622"/>
+  <rect x="800" y="12" width="380" height="308" fill="url(#dots)" opacity=".32"/>
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-    <text x="49" y="163" font-size="74" letter-spacing="-3" font-weight="700" fill="#FAF9FF">Dev Chaudhary</text>
-    <text x="53" y="217" font-size="34" fill="#C6C7E4">AI student · TH Deggendorf</text>
+    <text x="50" y="171" font-size="98" font-weight="700" letter-spacing="-5" fill="#F6F8FF">Dev Chaudhary</text>
+    <text x="56" y="230" font-size="34" fill="#B6C5DE">Artificial Intelligence <tspan fill="#86B4FF">/</tspan> TH Deggendorf</text>
   </g>
-  <g fill="none" stroke-linecap="round">
-    <g stroke="#73E8FF">
-      <path d="M610 165 C714 165 710 11 817 26 S970 396 1095 301 Q1140 301 1199 212" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 16 817 28 S970 387 1095 299 Q1140 299 1199 217" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 21 817 30 S970 378 1095 297 Q1140 297 1199 222" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 26 817 32 S970 369 1095 295 Q1140 295 1199 227" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 31 817 34 S970 360 1095 293 Q1140 293 1199 232" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 41 817 38 S970 342 1095 289 Q1140 289 1199 242" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 46 817 40 S970 333 1095 287 Q1140 287 1199 247" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 51 817 42 S970 324 1095 285 Q1140 285 1199 252" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 56 817 44 S970 315 1095 283 Q1140 283 1199 257" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 61 817 46 S970 306 1095 281 Q1140 281 1199 262" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 36 817 36 S970 351 1095 291 Q1140 291 1199 237" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 36 817 36 S970 351 1095 291 Q1140 291 1199 237" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.0s"/>
-      <circle cx="817" cy="36" r="5" stroke-width="2" fill="#101029"/>
+  <g transform="translate(986 219)" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#plate" fill="#234CCA" stroke="#6288FF"/>
+    <g class="middle">
+      <use y="-55" xlink:href="#plate" fill="#416FFF" stroke="#8DBAFF"/>
+      <path d="M-115-55 0 2.5 115-55" fill="none" stroke="#C9E9FF" stroke-width="2" stroke-dasharray="4 6"/>
     </g>
-    <g stroke="#73BBFF">
-      <path d="M610 165 C714 165 710 54 817 69 S970 334 1095 259 Q1140 259 1199 188" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 59 817 71 S970 325 1095 257 Q1140 257 1199 193" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 64 817 73 S970 316 1095 255 Q1140 255 1199 198" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 69 817 75 S970 307 1095 253 Q1140 253 1199 203" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 74 817 77 S970 298 1095 251 Q1140 251 1199 208" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 84 817 81 S970 280 1095 247 Q1140 247 1199 218" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 89 817 83 S970 271 1095 245 Q1140 245 1199 223" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 94 817 85 S970 262 1095 243 Q1140 243 1199 228" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 99 817 87 S970 253 1095 241 Q1140 241 1199 233" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 104 817 89 S970 244 1095 239 Q1140 239 1199 238" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 79 817 79 S970 289 1095 249 Q1140 249 1199 213" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 79 817 79 S970 289 1095 249 Q1140 249 1199 213" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.12s"/>
-      <circle cx="817" cy="79" r="5" stroke-width="2" fill="#101029"/>
-    </g>
-    <g stroke="#888BFF">
-      <path d="M610 165 C714 165 710 97 817 112 S970 272 1095 217 Q1140 217 1199 164" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 102 817 114 S970 263 1095 215 Q1140 215 1199 169" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 107 817 116 S970 254 1095 213 Q1140 213 1199 174" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 112 817 118 S970 245 1095 211 Q1140 211 1199 179" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 117 817 120 S970 236 1095 209 Q1140 209 1199 184" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 127 817 124 S970 218 1095 205 Q1140 205 1199 194" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 132 817 126 S970 209 1095 203 Q1140 203 1199 199" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 137 817 128 S970 200 1095 201 Q1140 201 1199 204" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 142 817 130 S970 191 1095 199 Q1140 199 1199 209" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 147 817 132 S970 182 1095 197 Q1140 197 1199 214" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 122 817 122 S970 227 1095 207 Q1140 207 1199 189" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 122 817 122 S970 227 1095 207 Q1140 207 1199 189" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.24s"/>
-      <circle cx="817" cy="122" r="5" stroke-width="2" fill="#101029"/>
-    </g>
-    <g stroke="#B19AFF">
-      <path d="M610 165 C714 165 710 140 817 155 S970 210 1095 175 Q1140 175 1199 140" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 145 817 157 S970 201 1095 173 Q1140 173 1199 145" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 150 817 159 S970 192 1095 171 Q1140 171 1199 150" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 155 817 161 S970 183 1095 169 Q1140 169 1199 155" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 160 817 163 S970 174 1095 167 Q1140 167 1199 160" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 170 817 167 S970 156 1095 163 Q1140 163 1199 170" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 175 817 169 S970 147 1095 161 Q1140 161 1199 175" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 180 817 171 S970 138 1095 159 Q1140 159 1199 180" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 185 817 173 S970 129 1095 157 Q1140 157 1199 185" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 190 817 175 S970 120 1095 155 Q1140 155 1199 190" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 165 817 165 S970 165 1095 165 Q1140 165 1199 165" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 165 817 165 S970 165 1095 165 Q1140 165 1199 165" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.36s"/>
-      <circle cx="817" cy="165" r="5" stroke-width="2" fill="#101029"/>
-    </g>
-    <g stroke="#E1A4FF">
-      <path d="M610 165 C714 165 710 183 817 198 S970 148 1095 133 Q1140 133 1199 116" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 188 817 200 S970 139 1095 131 Q1140 131 1199 121" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 193 817 202 S970 130 1095 129 Q1140 129 1199 126" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 198 817 204 S970 121 1095 127 Q1140 127 1199 131" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 203 817 206 S970 112 1095 125 Q1140 125 1199 136" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 213 817 210 S970 94 1095 121 Q1140 121 1199 146" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 218 817 212 S970 85 1095 119 Q1140 119 1199 151" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 223 817 214 S970 76 1095 117 Q1140 117 1199 156" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 228 817 216 S970 67 1095 115 Q1140 115 1199 161" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 233 817 218 S970 58 1095 113 Q1140 113 1199 166" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 208 817 208 S970 103 1095 123 Q1140 123 1199 141" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 208 817 208 S970 103 1095 123 Q1140 123 1199 141" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.48s"/>
-      <circle cx="817" cy="208" r="5" stroke-width="2" fill="#101029"/>
-    </g>
-    <g stroke="#FF99BC">
-      <path d="M610 165 C714 165 710 226 817 241 S970 86 1095 91 Q1140 91 1199 92" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 231 817 243 S970 77 1095 89 Q1140 89 1199 97" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 236 817 245 S970 68 1095 87 Q1140 87 1199 102" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 241 817 247 S970 59 1095 85 Q1140 85 1199 107" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 246 817 249 S970 50 1095 83 Q1140 83 1199 112" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 256 817 253 S970 32 1095 79 Q1140 79 1199 122" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 261 817 255 S970 23 1095 77 Q1140 77 1199 127" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 266 817 257 S970 14 1095 75 Q1140 75 1199 132" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 271 817 259 S970 5 1095 73 Q1140 73 1199 137" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 276 817 261 S970 -4 1095 71 Q1140 71 1199 142" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 251 817 251 S970 41 1095 81 Q1140 81 1199 117" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 251 817 251 S970 41 1095 81 Q1140 81 1199 117" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.6s"/>
-      <circle cx="817" cy="251" r="5" stroke-width="2" fill="#101029"/>
-    </g>
-    <g stroke="#FFAC72">
-      <path d="M610 165 C714 165 710 269 817 284 S970 24 1095 49 Q1140 49 1199 68" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 274 817 286 S970 15 1095 47 Q1140 47 1199 73" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 279 817 288 S970 6 1095 45 Q1140 45 1199 78" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 284 817 290 S970 -3 1095 43 Q1140 43 1199 83" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 289 817 292 S970 -12 1095 41 Q1140 41 1199 88" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 299 817 296 S970 -30 1095 37 Q1140 37 1199 98" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 304 817 298 S970 -39 1095 35 Q1140 35 1199 103" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 309 817 300 S970 -48 1095 33 Q1140 33 1199 108" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 314 817 302 S970 -57 1095 31 Q1140 31 1199 113" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 319 817 304 S970 -66 1095 29 Q1140 29 1199 118" stroke-opacity=".46" stroke-width=".9"/>
-      <path d="M610 165 C714 165 710 294 817 294 S970 -21 1095 39 Q1140 39 1199 93" stroke-width="2"/>
-      <path class="signal" d="M610 165 C714 165 710 294 817 294 S970 -21 1095 39 Q1140 39 1199 93" pathLength="1" stroke="#FAF9FF" stroke-width="3" stroke-dasharray=".03 .97" style="animation-delay:-0.72s"/>
-      <circle cx="817" cy="294" r="5" stroke-width="2" fill="#101029"/>
+    <g class="top">
+      <use y="-110" xlink:href="#plate" fill="url(#glass)" stroke="#98C6FF"/>
+      <g transform="matrix(1 .5 -1 .5 0 -110)">
+        <path d="M-77-38.5H77M-77 0H77M-77 38.5H77M-38.5-77V77M0-77V77M38.5-77V77" stroke="#284DBA" opacity=".55"/>
+        <path d="M-38.5-38.5V0H38.5V38.5" stroke="#153BBD" stroke-width="4" fill="none"/>
+        <circle cx="-38.5" cy="-38.5" r="7" fill="#102B89" stroke="#F0FBFF" stroke-width="3"/>
+        <circle cx="-38.5" cy="0" r="7" fill="#102B89" stroke="#F0FBFF" stroke-width="3"/>
+        <circle cx="38.5" cy="0" r="7" fill="#102B89" stroke="#F0FBFF" stroke-width="3"/>
+        <circle cx="38.5" cy="38.5" r="7" fill="#102B89" stroke="#F0FBFF" stroke-width="3"/>
+      </g>
     </g>
   </g>
-  <circle cx="610" cy="165" r="7" fill="#FAF9FF"/>
 </svg>
